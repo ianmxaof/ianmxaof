@@ -1,6 +1,8 @@
-## PowerCore
+## Ian Murphy
 
-I build local-first AI tooling: agent workflows with a human approval step, retrieval over personal notes, and guardrails that keep model output honest.
+Infrastructure and operations engineer in the Bay Area. I build local-first AI tooling: agent workflows with a human approval step, retrieval over personal notes, and guardrails that keep model output honest.
+
+Most of my work is in private repos, which is why the contribution graph is busier than what's public. lancedb-vault-rag is extracted from a larger private RAG project, so its public history is short; grounded-tailor is a small new project.
 
 ### Selected work
 
